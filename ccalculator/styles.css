@@ -1,0 +1,149 @@
+body {
+    background-color: rgb(27, 27, 27);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    height: 100vh;
+    font-weight: 100;
+    font-size: 15px;
+    font-family: 'Trebuchet MS', sans-serif;
+    /* Добавил sans-serif для надежности */
+    margin: 0;
+}
+
+#calculator {
+    border: solid 7px;
+    border-radius: 30px;
+    /* ВОЗВРАЩАЕМ ТВОИ VW И VH — СТРОЙНЫЙ ВИД */
+    width: 47vw;
+    height: 55vh;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 17px;
+    background-color: #2e2e2e;
+    box-sizing: border-box;
+    /* Важно, чтобы паддинги не ломали размер */
+}
+
+.display {
+    border: solid 5px;
+    width: 100%;
+    /* ИЗМЕНЕНО: Сделали высоту в px, чтобы текст не прыгал */
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+#display {
+    border: none;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    font-size: 37px;
+    background-color: #fff;
+    box-sizing: border-box;
+    text-align: right;
+    overflow-x: auto;
+    padding: 0 8px;
+}
+
+#display:hover {
+    border: none;
+    /* Изменил на серый, белый на белом не виден */
+}
+
+#display:focus {
+    outline: none;
+}
+
+#numpad {
+    /* ИЗМЕНЕНО: Убрали clamp, оставили чистые 80% высоты от корпуса */
+    height: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    justify-content: space-evenly;
+    align-content: space-evenly;
+    /* Центрируем кнопки по вертикали внутри */
+    flex: 3;
+}
+
+.number {
+    border: solid 3px;
+    border-radius: 10px;
+    width: 28%;
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    /* Фиксированный размер шрифта */
+    background-color: #eee;
+    cursor: pointer;
+    /* Чтобы было понятно, что кликабельно */
+}
+
+/* Эффект при нажатии на цифру */
+.number:active {
+    background-color: #ddd;
+}
+
+#operators-pad {
+    display: flex;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    justify-content: space-evenly;
+    align-content: space-evenly;
+    /* Центрируем кнопки по вертикали внутри */
+    height: 80%;
+    flex: 1;
+}
+
+.operator {
+    border: solid 3px;
+    border-radius: 10px;
+    width: 90%;
+    height: 20%;
+    font-size: 40px;
+    /* Фиксированный размер шрифта */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(234, 154, 7);
+    color: rgb(255, 255, 255);
+    /* Белый текст на оранжевом */
+    cursor: pointer;
+}
+
+/* Эффект при нажатии на оператор */
+.operator:active {
+    background-color: #e68a00;
+}
+
+
+#clear,
+#equal {
+    background-color: rgb(234, 154, 7);
+    color: rgb(255, 255, 255);
+    border: solid 3px;
+    border-radius: 10px;
+    width: 28%;
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    /* Фиксированный размер шрифта */
+    cursor: pointer;
+}
+
+#clear:active,
+#equal:active {
+    background-color: #e68a00;
+}
